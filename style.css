@@ -1,0 +1,62 @@
+
+h3 {
+background-color: yellow;
+}
+
+* {
+
+
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-position: top left;
+
+}
+
+#d1 {
+    background-image: linear-gradient(to right, rgba(117, 205, 117, 0.546), rgba(231, 157, 20, 0.842) ) ;
+    height: 500px;
+;
+}
+
+.star {
+    width: 60px;
+    height: 60px;
+    background-color: whitesmoke;
+    border-radius: 10%;
+    animation: twinkle 10s infinite;}
+@keyframes twinkle {
+
+from {
+
+background-color: yellow;
+
+border-radius: 60px;
+
+border-color: brown;
+
+}
+
+to {
+
+background-color: white;
+
+border-radius: 10px;
+
+border-color: rgb(86, 5, 157);
+
+}
+
+to {
+
+background-color: red;
+
+}
+
+to {
+
+background-color: blue;
+
+}
+
+}
+
